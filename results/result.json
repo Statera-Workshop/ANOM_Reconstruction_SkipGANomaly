@@ -1,0 +1,17 @@
+{
+ "name": "unsb_skip_ganomaly",
+ "group": "UNSUP_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, AUROC above 0.6",
+ "metric": "AUROC",
+ "value": 0.8173,
+ "chance": 0.5,
+ "first10_loss": 5.08885,
+ "last10_loss": 0.37352,
+ "gpu_h": 0.004,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 07:39",
+ "notes": "Skip-GANomaly (Akcay et al. 2019): U-Net generator with skip connections, discriminator; loss 1 adv + 40 L1 reconstruction + 1 latent (discriminator features); score 0.9 recon + 0.1 latent; 7433 normal train crops, test 6699 (4848 anomalous); 4000 steps; seed 777"
+}
